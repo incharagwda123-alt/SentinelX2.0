@@ -754,4 +754,5 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 <strong>Built with ❤️ for the AI agent community</strong>
 </div>
 #   S e n t i n e l X 2 . 0  
+ #   S e n t i n e l X 2 . 0  
  
